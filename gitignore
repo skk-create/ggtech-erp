@@ -1,0 +1,33 @@
+# Afhankelijkheden en bouwresultaat
+node_modules/
+dist/
+.wrangler/
+
+# Geheimen: nooit in de repo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+service_role*
+
+# Supabase lokaal
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+
+# Logs en tijdelijke bestanden
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Editor
+.vscode/
+.idea/
+
+# Lokale testbestanden en uitvoer
+dev/*.local.*
+dev/output/
